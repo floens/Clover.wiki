@@ -1,2 +1,2 @@
-Welcome to the Clover wiki!
+[Building-Clover](https://github.com/Floens/Clover/wiki/Building-Clover)
 
