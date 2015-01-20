@@ -25,11 +25,7 @@
 * Close the SDK Manager when finished  
 * Open up the Clover/build.gradle file in Android Studio  
 * Click "try again" to sync the project  
-* Wait for Gradle to finish (can take a very long time)  
-* In the console type  
-`cd Clover`  
-`git update-index --assume-unchanged Clover/Clover.iml`  
-`git update-index --assume-unchanged Clover/app/app.iml`  
+* Wait for Gradle to finish (can take a very long time)   
 And you're ready to make changes!
 
 
