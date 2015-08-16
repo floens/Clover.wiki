@@ -36,9 +36,9 @@ And you're ready to make changes!
 * Make a descriptive title and click Create pull request button
 
 
-### Compiling Clover
+### Compiling Clover for first-timers
 * In Android Studio, make sure the module tab at the top is set on "app"
 * Click the Run button next to the app module selection tab
 * If an Android Virtual Device tab pops up and you are not sending the compiled app to a connected device OR testing the app in a VM, click "Cancel" in the window.
 * The compiled app should be generated in the folder Clover/Clover/generated/apk/
-
+* The generated .apk file to be installed on a device will be named app-debug.apk if compiling straight from github.
