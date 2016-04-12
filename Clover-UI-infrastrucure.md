@@ -1,4 +1,4 @@
-## Clover ui infrastructure
+## Clover UI infrastructure
 
 You won't find any fragments in Clover v2, and there is only one Activity (the [StartActivity](https://github.com/Floens/Clover/blob/dev/Clover/app/src/main/java/org/floens/chan/ui/activity/StartActivity.java))
 
