@@ -1,2 +1,3 @@
-[Building Clover](https://github.com/Floens/Clover/wiki/Building-Clover)
+[How to build Clover](https://github.com/Floens/Clover/wiki/Building-Clover)  
+[How to add a new theme](https://github.com/Floens/Clover/wiki/Adding-a-new-theme)
 
