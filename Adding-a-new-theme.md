@@ -1,4 +1,4 @@
-### Adding a theme to Clover
+## Adding a theme to Clover
 A theme in Clover is a collection of new colors for the various elements in the app.
 
 Themes can be added to Clover without knowing a programming language. Only a few changes need to be made to the code for each theme, the rest is editing a xml file.
