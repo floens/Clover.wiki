@@ -5,7 +5,7 @@ Themes can be added to Clover without knowing a programming language. Only a few
 
 First, set up Android studio as described in the "building clover" page.
 
-Edit the styles file located at `app/src/main/res/values/style.xml`. Each theme either extends a light or a dark theme. Themes inherit all values by default from their parent theme, and you can override each value if needed. The black theme for example inherits from the dark theme and only changes a few values to make it completely black.
+Edit the styles file located at `app/src/main/res/values/styles.xml`. Each theme either extends a light or a dark theme. Themes inherit all values by default from their parent theme, and you can override each value if needed. The black theme for example inherits from the dark theme and only changes a few values to make it completely black.
 
 Add your own style block by copying one of the other themes and start editing the colors.
 
