@@ -1,5 +1,8 @@
 ## Building Clover
 
+#### Note
+The [dev builds](https://floens.github.io/Clover/#dev) channel automatically compile from the dev branch, if you just want the latest build.
+
 ### Install the required tools
 * Install [git](http://git-scm.com/downloads)  
 * Install [Android Studio](https://developer.android.com/sdk/index.html)  
